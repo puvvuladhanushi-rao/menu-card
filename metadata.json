@@ -1,0 +1,6 @@
+{
+  "name": "Nizam's Irani Café",
+  "description": "A full-stack application for Nizam's Irani Café featuring a live digital menu, order placement, table reservations, and an interactive real-time staff/admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
